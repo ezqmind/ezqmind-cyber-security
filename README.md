@@ -12,3 +12,14 @@ Harga Rp15.000.000. Akses repo config privat diberikan ke username GitHub pembel
 
 Pemesanan: https://ezqmind.com/
 Pendiri: Marfiel Handito
+
+## Laporan log serangan
+
+Berdasarkan log traffic yang tercatat di zone EzQmind:
+
+- Total request tercatat: 809.810
+- Request serangan: 34.945
+- IP penyerang: 9.633
+- Serangan kritikal yang tembus membawa hasil: 0
+- Serangan prioritas tinggi: 17.379
+- Serangan prioritas menengah: 17.566
