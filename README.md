@@ -24,3 +24,4 @@ Berdasarkan log traffic yang tercatat di zone EzQmind:
 - Serangan prioritas tinggi: 17.379
 - Serangan prioritas menengah: 17.566
 - Hasil yang berhasil dibawa penyerang berupa secret/data: 0
+- Celah kritikal: 0
