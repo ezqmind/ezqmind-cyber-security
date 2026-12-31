@@ -4,7 +4,7 @@ Config pertahanan website berbasis Cloudflare, dikembangkan dan dipakai langsung
 
 Hasilnya terukur: Mozilla Observatory A+ 160, ImmuniWeb A+, SSL Labs A+, dengan website tetap berjalan normal dan tetap muncul di hasil pencarian Google serta AI.
 
-Config ini teruji serangan nyata setiap hari di ezqmind.com, dengan 34.945 request serangan tercatat dari 9.633 IP penyerang, termasuk 17.379 serangan prioritas tinggi.
+Config ini teruji serangan nyata setiap hari di ezqmind.com, dengan 41.782 request serangan gabungan (serangan langsung + plagiat pola) tercatat dari 9.686 IP penyerang, termasuk 22.727 serangan prioritas tinggi dan 19.055 serangan prioritas menengah (termasuk plagiat pola), dari total 818.796 request pada 25-31 Des 2026 s/d 15.28 WIB, dengan serangan yang tembus membawa hasil 0.
 
 Dapat dipasang pada website WordPress, Laravel, dan website custom di belakang Cloudflare. Penyesuaian dilakukan mengikuti website pembeli.
 
@@ -17,11 +17,11 @@ Pendiri: Marfiel Handito
 
 Berdasarkan log traffic yang tercatat di zone EzQmind:
 
-- Total request tercatat: 809.810
-- Request serangan: 34.945
-- IP penyerang: 9.633
+- Total request tercatat (25-31 Des 2026 s/d 15.28 WIB): 818.796
+- Request serangan gabungan (serangan langsung + plagiat pola): 41.782
+- IP penyerang: 9.686
 - Serangan kritikal yang tembus membawa hasil: 0
-- Serangan prioritas tinggi: 17.379
-- Serangan prioritas menengah: 17.566
+- Serangan prioritas tinggi: 22.727
+- Serangan prioritas menengah (termasuk plagiat pola): 19.055
 - Hasil yang berhasil dibawa penyerang berupa secret/data: 0
 - Celah kritikal: 0
