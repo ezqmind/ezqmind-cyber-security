@@ -8,7 +8,7 @@ Config ini teruji serangan nyata setiap hari di ezqmind.com, dengan 34.945 reque
 
 Dapat dipasang pada website WordPress, Laravel, dan website custom di belakang Cloudflare. Penyesuaian dilakukan mengikuti website pembeli.
 
-Harga Rp15.000.000. Akses repo config privat diberikan ke username GitHub pembeli setelah pembayaran, untuk satu bisnis dan tidak untuk dijual ulang. Tersedia jasa pemasangan hingga skor keamanan tercapai di domain pembeli.
+Harga repo Rp15.000.000, di luar jasa instalasi. Akses repo config privat diberikan ke username GitHub pembeli setelah pembayaran, untuk satu bisnis dan tidak untuk dijual ulang. Tersedia jasa pemasangan hingga skor keamanan tercapai di domain pembeli.
 
 Pemesanan: https://ezqmind.com/
 Pendiri: Marfiel Handito
