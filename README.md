@@ -1,27 +1,22 @@
 # EzQmind Cyber Security
 
-Saya Marfiel Handito, founder EzQmind. Web saya https://ezqmind.com/ kena scan dan percobaan nyolong aset tiap hari, jadi saya bangun config pertahanannya sendiri di Cloudflare. Config itu yang saya jual di sini.
+Config pertahanan website berbasis Cloudflare, dikembangkan dan dipakai langsung oleh EzQmind di https://ezqmind.com/.
 
-Isinya gabungan WAF, gerbang worker, decoy honeypot, daftar bot plagiat yang saya update dari OSINT, dan header keamanan. Sudah jalan live di web saya, bukan contoh dari tutorial.
+Paket ini menggabungkan WAF, gerbang worker, decoy honeypot, database bot plagiat yang diperbarui berkala dari OSINT, dan header keamanan. Hasilnya terukur: Mozilla Observatory A+ 160, ImmuniWeb A+, SSL Labs A+, dengan website tetap berjalan normal.
 
-Skor web saya sekarang:
+Bot AI resmi diizinkan membaca halaman publik agar website tetap muncul di hasil pencarian AI. Aset CSS/JS, file secret, dan API privat tetap ditolak 403. Bot plagiat, penyamar crawler, dan percobaan mengakses .env atau .git diblokir. Pengunjung asli serta crawler Google dan Bing tidak terdampak.
 
-- Mozilla Observatory A+ 160
-- ImmuniWeb A+
-- SSL Labs A+
+Bukti pengujian langsung ke ezqmind.com:
 
-Cara kerjanya sederhana. Bot AI resmi boleh baca halaman publik, jadi web tetap muncul di jawaban AI. Tapi aset CSS/JS, file secret, dan API privat tetap 403. Bot plagiat dan yang nyamar jadi crawler saya blokir. Yang buru .env dan .git juga 403. Tamu asli dan Google/Bing asli tidak kena blokir.
+- Pengunjung membuka homepage: 200
+- GPTBot membuka homepage: 200
+- CCBot membuka homepage: 403
+- GPTBot mengambil app.js: 403
+- Percobaan mengakses .env: 403
 
-Bukti uji langsung ke ezqmind.com:
+Dapat dipasang pada website WordPress, Laravel, dan website custom di belakang Cloudflare. Domain dan CSP disesuaikan dengan website pembeli. Env menggunakan akun pembeli; tidak ada secret penjual yang disertakan.
 
-- Tamu buka homepage: 200
-- GPTBot buka homepage: 200
-- CCBot buka homepage: 403
-- GPTBot ambil app.js: 403
-- Buru .env: 403
+Harga mulai Rp1.000.000. Akses repo config privat diberikan ke username GitHub pembeli setelah pembayaran, untuk satu bisnis dan tidak untuk dijual ulang. Tersedia jasa pemasangan dan penyesuaian hingga skor keamanan tercapai di domain pembeli.
 
-Config ini bisa dipasang di web WordPress, Laravel, atau web custom, asal di belakang Cloudflare. Domain dan CSP saya sesuaikan sama web pembeli. Env isi sendiri pakai akun pembeli, secret saya tidak ikut.
-
-Harga mulai Rp1.000.000. Repo config-nya privat, akses saya kasih ke username GitHub pembeli setelah bayar. Satu pembeli buat satu bisnis, tidak boleh dijual ulang. Kalau mau sekalian saya pasangin sampai skornya keluar di domain pembeli, bisa.
-
-Order lewat https://ezqmind.com/
+Pemesanan: https://ezqmind.com/
+Pendiri: Marfiel Handito
